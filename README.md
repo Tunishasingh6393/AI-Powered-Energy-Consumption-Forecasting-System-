@@ -1,3 +1,6 @@
+# AI-Powered-Energy-Consumption-Forecasting-System-
+>>>>>>> 46d31be17eb972238c6e0b7e4354ee68036d30af
+=======
 # AI-Powered Energy Consumption Forecasting System 🚀⚡
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue)](https://www.python.org/)
@@ -57,8 +60,8 @@ Visualizations (PNG) + Metrics (RMSE, R²)
 
 ### 1. Clone & Setup
 ```bash
-git clone https://github.com/yourusername/AI-Energy-Forecasting.git
-cd AI-Energy-Forecasting
+git clone https://github.com/Tunishasingh6393/AI-Powered-Energy-Consumption-Forecasting-System-.git
+cd AI-Powered-Energy-Consumption-Forecasting-System-
 ```
 
 ### 2. Environment (Windows/Mac/Linux)
@@ -71,7 +74,7 @@ venv\\Scripts\\activate
 source venv/bin/activate
 
 # Install dependencies
-pip install -r requirements.txt
+pip install -r requirements_clean.txt
 ```
 
 ### 3. Run the System
@@ -96,15 +99,13 @@ jupyter notebook notebooks/
 
 ## 🛠️ Project Structure
 ```
-AI-Energy-Forecasting/
+AI-Powered-Energy-Consumption-Forecasting-System-/
 ├── data/                 # Sample dataset
-│   └── energy_consumption.csv
 ├── notebooks/            # Jupyter analysis
 ├── src/                  # Modular code
 ├── outputs/              # Generated plots & models
-├── images/               # README screenshots
 ├── README.md
-├── requirements.txt
+├── requirements_clean.txt
 ├── main.py              # One-click execution
 └── .gitignore
 ```
@@ -125,26 +126,13 @@ AI-Energy-Forecasting/
 - Production code structure
 - GitHub portfolio building
 
-## Future Enhancements
-- [ ] Real-time API deployment (Flask/FastAPI)
-- [ ] Deep Learning (LSTM/Transformer)
-- [ ] Multi-region forecasting
-- [ ] Dashboard (Streamlit/Dash)
-
-## Screenshots
-![Dataset](images/dataset_preview.png)
-![Predictions](images/rf_predictions.png)
-![Forecast](images/prophet_forecast.png)
-
 ## Author
-**Your Name** - Data Science Student  
-[LinkedIn](https://linkedin.com/in/yourprofile) | [Portfolio](https://yourportfolio.com)
+**Tunisha Singh** - Data Science Student  
 
 ## License
-MIT License - See [LICENSE](LICENSE) file.
+MIT License
 
----
 
-⭐ **Star this repo if it helped your placements!**  
-💬 **Issues/PRs welcome**
-
+=======
+# AI-Powered-Energy-Consumption-Forecasting-System-
+>>>>>>> 46d31be17eb972238c6e0b7e4354ee68036d30af
